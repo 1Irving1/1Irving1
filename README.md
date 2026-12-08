@@ -71,12 +71,12 @@ Java와 Spring 기반으로 백엔드 개발을 하고 있습니다.
 `Java` `Spring Boot` `JPA` `PostgreSQL` `Jenkins`
 
 ### [꾸기](https://github.com/TeamYumYum) · 사진으로 식단을 기록하는 AI 건강 코치 앱
-팀원 (AI 담당) · 6인 · SSAFY · 2026
+팀원 (AI · Backend 담당) · 6인 · SSAFY · 2026
 
 - 인용 대조와 숫자 재계산으로 근거 없는 답변을 차단하는 RAG 영양 상담 채팅 구현
 - 음식 인식은 AI, 영양 수치는 공식 데이터와 서버 계산이 맡도록 역할 분리
 
-`Python` `FastAPI` `RAG` `LLM API`
+`Python` `FastAPI` `Spring Boot` `RAG` `LLM API`
 
 ## 📁 Other Projects
 
