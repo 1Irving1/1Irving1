@@ -1,31 +1,54 @@
 # 안녕하세요, 정상훈입니다 👋
 
-Java·Spring 기반 백엔드 개발자입니다.  
-실시간 데이터 처리와, 서비스에 AI 기능을 연동하는 작업을 주로 해 왔습니다.
+Java와 Spring 기반으로 백엔드 개발을 하고 있습니다.  
+실시간 데이터 처리와 AI 기능을 서비스에 연동하는 작업을 해 왔습니다.
 
 📫 1230david@naver.com
 
 ## 🛠 Tech Stack
 
-**Language**  
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Backend**  
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-
-**Database**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
-
-**CI/CD**  
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
-**AI**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+<table>
+  <tr>
+    <td><b>Language</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+      <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="JPA"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Database</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Migration</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>CI/CD</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Featured Projects
 
@@ -34,7 +57,7 @@ Java·Spring 기반 백엔드 개발자입니다.
 팀장 · 6인 · SSAFY · 2026
 
 - 60초 주기 시세 조회를 증권사 실시간 구독으로 바꿔 체결마다 화면에 반영
-- 구독 전환이 필요한 시세는 WebSocket, 받기만 하는 자산 평가액은 SSE로 분리
+- 시세 데이터는 WebSocket, 자산 평가액은 SSE로 분리해 데이터 특성에 맞게 실시간 통신 방식 적용
 - 부하 테스트로 같은 초 체결이 누락되던 결함을 찾아 갱신 기준 수정
 
 `Java` `Spring Boot` `WebSocket` `SSE` `PostgreSQL`
@@ -43,8 +66,7 @@ Java·Spring 기반 백엔드 개발자입니다.
 팀장 · 6인 · SSAFY · 2026
 
 - 최대 2분 걸리던 AI 개정안 생성을 요청과 분리하고 작업 상태를 저장 (동시 처리 5건 제한)
-- 프로젝트 도메인 API 구현, 동시 수정에 낙관적 락 적용
-- MySQL에서 PostgreSQL로 전환, Jenkins로 dev / prod 배포 분리
+- 동시 수정에 낙관적 락 적용, Jenkins로 dev / prod 배포 분리
 
 `Java` `Spring Boot` `JPA` `PostgreSQL` `Jenkins`
 
@@ -53,18 +75,16 @@ Java·Spring 기반 백엔드 개발자입니다.
 
 - 인용 대조와 숫자 재계산으로 근거 없는 답변을 차단하는 RAG 영양 상담 채팅 구현
 - 음식 인식은 AI, 영양 수치는 공식 데이터와 서버 계산이 맡도록 역할 분리
-- 설정 하나로 여러 LLM 공급자를 전환하는 게이트웨이 구현
 
 `Python` `FastAPI` `RAG` `LLM API`
 
 ## 📁 Other Projects
 
-- **세금 계산 챗봇** · 세금 솔루션 기업 산학협력 · 팀원 · 2025  
-  세법 질문은 RAG, 세액은 정해진 산식으로 처리하도록 분리해 같은 테스트셋에서 정확도 60% → 85%
-- **[두리번](https://github.com/duribeon-ssafy-home/ssafy-home)** · 부동산 매물 위험도 분석·추천 서비스 · 팀원 · 2026  
-  위험도 분석 API 담당. 비교 매물이 3건 이하면 점수 대신 '측정 불가'를 반환
-- **수어 번역 키오스크** · 캡스톤디자인 · PM · 2025  
-  CNN·RNN·LSTM·GRU 비교 후, LSTM보다 가벼운 GRU를 튜닝해 연속 수어 인식 성능 확보. 학회 논문 2편 · 팀워크상
+| 프로젝트 | 내용 |
+| --- | --- |
+| **세금 계산 챗봇**<br/><sub>산학협력 · 팀원 · 2025</sub> | 세법 질문은 RAG, 세액은 정해진 산식으로 처리하도록 분리해 정확도 60% → 85% |
+| **[두리번](https://github.com/duribeon-ssafy-home/ssafy-home)**<br/><sub>SSAFY · 팀원 · 2026</sub> | 부동산 매물 위험도 분석 API 담당. 비교 매물이 3건 이하면 점수 대신 '측정 불가' 반환 |
+| **수어 번역 키오스크**<br/><sub>캡스톤디자인 · PM · 2025</sub> | CNN·RNN·LSTM·GRU 비교 후 가벼운 GRU를 튜닝해 연속 수어 인식. 논문 2편 · 팀워크상 |
 
 ## 🔧 In Progress
 
